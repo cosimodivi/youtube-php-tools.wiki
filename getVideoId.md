@@ -1,4 +1,3 @@
-# getVideoId
 
 This is the first function you have to use for return the youtube video id from youtube urls.
 
