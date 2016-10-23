@@ -1,1 +1,1 @@
-List of all functions
+Check out explanations of all functions
